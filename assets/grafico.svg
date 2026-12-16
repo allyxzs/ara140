@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" font-family="system-ui, sans-serif">
+<defs><radialGradient id="fundo" cx="0.35" cy="0.5" r="0.9"><stop offset="0" stop-color="#171038"/><stop offset="1" stop-color="#030308"/></radialGradient></defs>
+<rect width="920" height="560" fill="url(#fundo)"/>
+<circle cx="41" cy="23" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="178" cy="112" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="315" cy="201" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="452" cy="290" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="589" cy="379" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="726" cy="468" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="863" cy="557" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="80" cy="86" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="217" cy="175" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="354" cy="264" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="491" cy="353" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="628" cy="442" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="765" cy="531" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="902" cy="60" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="119" cy="149" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="256" cy="238" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="393" cy="327" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="530" cy="416" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="667" cy="505" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="804" cy="34" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="21" cy="123" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="158" cy="212" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="295" cy="301" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="432" cy="390" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="569" cy="479" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="706" cy="8" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="843" cy="97" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="60" cy="186" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="197" cy="275" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="334" cy="364" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="471" cy="453" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="608" cy="542" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="745" cy="71" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="882" cy="160" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="99" cy="249" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="236" cy="338" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="373" cy="427" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="510" cy="516" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="647" cy="45" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="784" cy="134" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="1" cy="223" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="138" cy="312" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="275" cy="401" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="412" cy="490" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="549" cy="19" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="686" cy="108" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="823" cy="197" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="40" cy="286" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="177" cy="375" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="314" cy="464" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="451" cy="553" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="588" cy="82" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="725" cy="171" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="862" cy="260" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="79" cy="349" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="216" cy="438" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="353" cy="527" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="490" cy="56" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="627" cy="145" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="764" cy="234" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="901" cy="323" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="118" cy="412" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="255" cy="501" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="392" cy="30" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="529" cy="119" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="666" cy="208" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="803" cy="297" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="20" cy="386" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="157" cy="475" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="294" cy="4" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="431" cy="93" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="568" cy="182" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="705" cy="271" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="842" cy="360" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="59" cy="449" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="196" cy="538" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="333" cy="67" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="470" cy="156" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="607" cy="245" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="744" cy="334" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="881" cy="423" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="98" cy="512" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="235" cy="41" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="372" cy="130" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="509" cy="219" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="646" cy="308" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="783" cy="397" r="3" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="0" cy="486" r="1" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="137" cy="15" r="2" fill="#c4b5fd" opacity="0.55"/>
+<circle cx="274" cy="104" r="3" fill="#c4b5fd" opacity="0.55"/>
+<text x="48" y="52" fill="#f5f3ff" font-size="25" font-weight="700">As órbitas dos oito planetas</text>
+<text x="48" y="78" fill="#a5b4fc" font-size="14">distância ao Sol em escala logarítmica — em escala real, Mercúrio sumiria colado no Sol</text>
+<circle cx="300.0" cy="290.0" r="55.3" fill="none" stroke="rgba(165,180,252,0.35)" stroke-width="1.4"/>
+<circle cx="343.6" cy="255.9" r="5.3" fill="#b8a89a" stroke="#e0e7ff" stroke-width="1.4"/>
+<circle cx="660" cy="135" r="8" fill="#b8a89a"/>
+<text x="680" y="140" fill="#ede9fe" font-size="16" font-weight="700">Mercúrio</text>
+<text x="680" y="158" fill="#a5b4fc" font-size="13">0,39 UA · ano de 88 dias</text>
+<circle cx="300.0" cy="290.0" r="69.4" fill="none" stroke="rgba(165,180,252,0.35)" stroke-width="1.4"/>
+<circle cx="363.4" cy="318.2" r="6.6" fill="#e8c07d" stroke="#e0e7ff" stroke-width="1.4"/>
+<circle cx="660" cy="181" r="8" fill="#e8c07d"/>
+<text x="680" y="186" fill="#ede9fe" font-size="16" font-weight="700">Vênus</text>
+<text x="680" y="204" fill="#a5b4fc" font-size="13">0,72 UA · ano de 225 dias</text>
+<circle cx="300.0" cy="290.0" r="79.2" fill="none" stroke="rgba(165,180,252,0.35)" stroke-width="1.4"/>
+<circle cx="324.5" cy="214.7" r="6.7" fill="#4f9cf9" stroke="#e0e7ff" stroke-width="1.4"/>
+<circle cx="660" cy="227" r="8" fill="#4f9cf9"/>
+<text x="680" y="232" fill="#ede9fe" font-size="16" font-weight="700">Terra</text>
+<text x="680" y="250" fill="#a5b4fc" font-size="13">1,00 UA · ano de 365 dias</text>
+<circle cx="300.0" cy="290.0" r="94.3" fill="none" stroke="rgba(165,180,252,0.35)" stroke-width="1.4"/>
+<circle cx="363.1" cy="360.1" r="5.7" fill="#e07a4f" stroke="#e0e7ff" stroke-width="1.4"/>
+<circle cx="660" cy="273" r="8" fill="#e07a4f"/>
+<text x="680" y="278" fill="#ede9fe" font-size="16" font-weight="700">Marte</text>
+<text x="680" y="296" fill="#a5b4fc" font-size="13">1,52 UA · ano de 687 dias</text>
+<circle cx="300.0" cy="290.0" r="152.9" fill="none" stroke="rgba(165,180,252,0.35)" stroke-width="1.4"/>
+<circle cx="445.4" cy="242.8" r="13.7" fill="#d9b48c" stroke="#e0e7ff" stroke-width="1.4"/>
+<circle cx="660" cy="319" r="8" fill="#d9b48c"/>
+<text x="680" y="324" fill="#ede9fe" font-size="16" font-weight="700">Júpiter</text>
+<text x="680" y="342" fill="#a5b4fc" font-size="13">5,20 UA · ano de 4.331 dias</text>
+<circle cx="300.0" cy="290.0" r="187.4" fill="none" stroke="rgba(165,180,252,0.35)" stroke-width="1.4"/>
+<circle cx="376.2" cy="461.2" r="13.1" fill="#e3cf9e" stroke="#e0e7ff" stroke-width="1.4"/>
+<circle cx="660" cy="365" r="8" fill="#e3cf9e"/>
+<text x="680" y="370" fill="#ede9fe" font-size="16" font-weight="700">Saturno</text>
+<text x="680" y="388" fill="#a5b4fc" font-size="13">9,54 UA · ano de 10.747 dias</text>
+<circle cx="300.0" cy="290.0" r="229.8" fill="none" stroke="rgba(165,180,252,0.35)" stroke-width="1.4"/>
+<circle cx="435.1" cy="104.1" r="10.3" fill="#8fd8dd" stroke="#e0e7ff" stroke-width="1.4"/>
+<circle cx="660" cy="411" r="8" fill="#8fd8dd"/>
+<text x="680" y="416" fill="#ede9fe" font-size="16" font-weight="700">Urano</text>
+<text x="680" y="434" fill="#a5b4fc" font-size="13">19,19 UA · ano de 30.589 dias</text>
+<circle cx="300.0" cy="290.0" r="257.9" fill="none" stroke="rgba(165,180,252,0.35)" stroke-width="1.4"/>
+<circle cx="552.2" cy="343.6" r="10.2" fill="#5f7df9" stroke="#e0e7ff" stroke-width="1.4"/>
+<circle cx="660" cy="457" r="8" fill="#5f7df9"/>
+<text x="680" y="462" fill="#ede9fe" font-size="16" font-weight="700">Netuno</text>
+<text x="680" y="480" fill="#a5b4fc" font-size="13">30,07 UA · ano de 59.800 dias</text>
+<circle cx="300.0" cy="290.0" r="17" fill="#fbbf24" stroke="#fde68a" stroke-width="4"/>
+</svg>
